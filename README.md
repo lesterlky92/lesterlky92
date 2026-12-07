@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Lester 👋
 
-<!--
-**lesterlky92/lesterlky92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder and CEO of a small company in Singapore. I'm not a developer by training, but I've been building with AI for about two years.
 
-Here are some ideas to get you started:
+## What I'm building: a Grok Bot team that runs a company
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I run day-to-day operations and my own life admin through a fleet of Grok Bots, each owning one job. A chief-of-staff bot coordinates the rest and only brings me the decisions. Others handle operations, monitoring, research, building new bots, and personal admin like travel and calendar.
+
+They all follow one shared operating contract: one job per bot, work handed over through files, and nothing involving money or outgoing messages happens without my approval.
+
+📍 Singapore · 𝕏 [@roflester](https://x.com/roflester)
+
+
+
+
+
+
